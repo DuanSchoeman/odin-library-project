@@ -1,0 +1,40 @@
+
+#book-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.book-card {
+    border: 2px solid #333;
+    border-radius: 4px;
+    padding: 20px;
+    margin: 10px;   
+    width: 250px;
+}
+
+  .book-title {
+    margin-top: 0;
+    color: #2c3e50;
+  }
+
+  .book-author {
+    color: #555;
+    font-style: italic;
+  }
+  
+  .book-pages {
+    color: #777;
+    font-size: 0.9rem;
+  }
+  
+  .book-status-read {
+    font-weight: bold;
+    color: #27ae60;  /* green */
+  }
+  
+  .book-status-unread {
+    font-weight: bold;
+    color: #e74c3c;  /* red */
+  }
